@@ -1,7 +1,7 @@
 {
   "id": "delta-reign",
   "name": "ME06: Delta Reign",
-  "updated": "2026-11-29T16:56:33.983418+00:00",
+  "updated": "2026-11-30T21:25:40.787368+00:00",
   "cards": [
     {
       "pid": 726510,
@@ -13,11 +13,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.21
         },
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.11
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-003.webp",
@@ -33,11 +33,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.2
         },
         {
           "t": "Normal",
-          "m": 0.09
+          "m": 0.08
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-009.webp",
@@ -53,7 +53,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.48
+          "m": 0.63
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-011.webp",
@@ -69,11 +69,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.19
+          "m": 0.15
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.25
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-012.webp",
@@ -89,11 +89,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.2
+          "m": 0.21
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-013.webp",
@@ -109,7 +109,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.41
+          "m": 0.49
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-014.webp",
@@ -125,11 +125,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.24
         },
         {
           "t": "Normal",
-          "m": 0.16
+          "m": 0.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-018.webp",
@@ -145,11 +145,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.23
         },
         {
           "t": "Holofoil",
-          "m": 0.2
+          "m": 0.18
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-019.webp",
@@ -165,7 +165,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.37
+          "m": 0.46
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-023.webp",
@@ -185,7 +185,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-026.webp",
@@ -201,7 +201,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.46
+          "m": 0.52
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-029.webp",
@@ -217,11 +217,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.1
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.21
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-031.webp",
@@ -237,11 +237,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.26
         },
         {
           "t": "Normal",
-          "m": 0.19
+          "m": 0.15
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-032.webp",
@@ -257,7 +257,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.43
+          "m": 0.52
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-033.webp",
@@ -273,11 +273,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.18
+          "m": 0.19
         },
         {
           "t": "Normal",
-          "m": 0.12
+          "m": 0.15
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-035.webp",
@@ -293,11 +293,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.22
         },
         {
           "t": "Normal",
-          "m": 0.11
+          "m": 0.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-036.webp",
@@ -313,11 +313,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.16
+          "m": 0.13
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.29
+          "m": 0.23
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-044.webp",
@@ -333,11 +333,11 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.38
+          "m": 0.18
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.35
+          "m": 0.25
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-045.webp",
@@ -353,7 +353,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.47
+          "m": 0.54
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-047.webp",
@@ -369,11 +369,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.18
+          "m": 0.23
         },
         {
           "t": "Holofoil",
-          "m": 0.17
+          "m": 0.18
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-053.webp",
@@ -389,11 +389,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.07
+          "m": 0.11
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.2
+          "m": 0.24
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-054.webp",
@@ -409,11 +409,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.13
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.16
+          "m": 0.15
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-055.webp",
@@ -433,7 +433,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.24
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-058.webp",
@@ -449,11 +449,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.29
+          "m": 0.25
         },
         {
           "t": "Normal",
-          "m": 0.19
+          "m": 0.16
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-060.webp",
@@ -469,7 +469,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.46
+          "m": 0.5
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-069.webp",
@@ -485,11 +485,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.29
+          "m": 0.25
         },
         {
           "t": "Normal",
-          "m": 0.18
+          "m": 0.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-070.webp",
@@ -505,11 +505,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.26
         },
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.11
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-071.webp",
@@ -525,11 +525,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.19
         },
         {
           "t": "Normal",
-          "m": 0.08
+          "m": 0.07
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-072.webp",
@@ -545,11 +545,11 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.17
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.2
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-075.webp",
@@ -565,11 +565,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.21
+          "m": 0.15
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.41
+          "m": 0.5
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-078.webp",
@@ -585,11 +585,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.08
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.23
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-079.webp",
@@ -605,11 +605,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.25
         },
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.2
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-080.webp",
@@ -629,7 +629,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.21
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-083.webp",
@@ -645,7 +645,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 4.13
+          "m": 4.54
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-084.webp",
@@ -661,11 +661,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.21
+          "m": 0.24
         },
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.15
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-085.webp",
@@ -681,11 +681,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.2
         },
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.2
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-089.webp",
@@ -701,11 +701,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.21
         },
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.11
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-090.webp",
@@ -721,7 +721,7 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.16
         },
         {
           "t": "Normal",
@@ -741,11 +741,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.06
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.24
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-092.webp",
@@ -765,7 +765,7 @@
         },
         {
           "t": "Normal",
-          "m": 0.07
+          "m": 0.08
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-093.webp",
@@ -781,7 +781,7 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.38
+          "m": 0.4
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-094.webp",
@@ -797,7 +797,7 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.24
+          "m": 0.25
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-096.webp",
@@ -813,7 +813,7 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.23
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-099.webp",
@@ -829,11 +829,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.16
+          "m": 0.11
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.23
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-100.webp",
@@ -849,11 +849,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.2
         },
         {
           "t": "Normal",
-          "m": 0.13
+          "m": 0.11
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-101.webp",
@@ -869,11 +869,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.16
+          "m": 0.1
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.23
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-102.webp",
@@ -889,11 +889,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.15
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.35
+          "m": 0.28
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-103.webp",
@@ -909,7 +909,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.68
+          "m": 1.61
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-104.webp",
@@ -925,7 +925,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 9.39
+          "m": 9.54
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-105.webp",
@@ -941,7 +941,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 14.71
+          "m": 15.47
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-106.webp",
@@ -957,7 +957,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 2.76
+          "m": 2.79
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-107.webp",
@@ -973,7 +973,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 2.32
+          "m": 2.28
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-109.webp",
@@ -989,7 +989,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 2.82
+          "m": 2.51
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-110.webp",
@@ -1005,7 +1005,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 16.33
+          "m": 17.03
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-111.webp",
@@ -1021,7 +1021,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 5.65
+          "m": 5.72
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-112.webp",
@@ -1037,7 +1037,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 21.52
+          "m": 21.44
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-114.webp",
@@ -1053,7 +1053,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 5.99
+          "m": 7.36
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-115.webp",
@@ -1069,7 +1069,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 21.91
+          "m": 22.46
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-117.webp",
@@ -1085,7 +1085,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.82
+          "m": 2.06
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-125.webp",
@@ -1101,7 +1101,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 3.18
+          "m": 3.91
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-126.webp",
@@ -1117,7 +1117,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.11
+          "m": 1.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-127.webp",
@@ -1133,7 +1133,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.84
+          "m": 1.97
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-128.webp",
@@ -1149,7 +1149,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.66
+          "m": 1.78
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-130.webp",
@@ -1165,7 +1165,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 4.34
+          "m": 4.68
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-131.webp",
@@ -1181,7 +1181,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 98.17
+          "m": 100.9
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-136.webp",
@@ -1197,7 +1197,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 17.84
+          "m": 17.94
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-139.webp",
@@ -1213,7 +1213,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 31.87
+          "m": 33.72
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-140.webp",
@@ -1245,7 +1245,7 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.4
+          "m": 0.41
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-095.webp",
@@ -1277,11 +1277,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.21
         },
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.13
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-001.webp",
@@ -1297,11 +1297,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.08
+          "m": 0.09
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.21
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-002.webp",
@@ -1321,7 +1321,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.2
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-004.webp",
@@ -1341,7 +1341,7 @@
         },
         {
           "t": "Holofoil",
-          "m": 0.18
+          "m": 0.14
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-005.webp",
@@ -1357,11 +1357,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.11
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.23
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-006.webp",
@@ -1377,11 +1377,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.08
+          "m": 0.11
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.2
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-007.webp",
@@ -1397,11 +1397,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.07
+          "m": 0.08
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.19
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-008.webp",
@@ -1421,7 +1421,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.26
+          "m": 0.24
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-010.webp",
@@ -1437,11 +1437,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.2
+          "m": 0.21
         },
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.13
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-015.webp",
@@ -1457,11 +1457,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.26
+          "m": 0.2
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-016.webp",
@@ -1477,7 +1477,7 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.18
         },
         {
           "t": "Normal",
@@ -1497,11 +1497,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.11
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.19
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-020.webp",
@@ -1517,11 +1517,11 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.11
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.16
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-021.webp",
@@ -1537,11 +1537,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.09
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.19
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-022.webp",
@@ -1557,7 +1557,7 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.12
+          "m": 0.08
         },
         {
           "t": "Reverse Holofoil",
@@ -1577,7 +1577,7 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.19
         },
         {
           "t": "Normal",
@@ -1597,11 +1597,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.11
+          "m": 0.08
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-027.webp",
@@ -1621,7 +1621,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-028.webp",
@@ -1637,11 +1637,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.23
         },
         {
           "t": "Normal",
-          "m": 0.11
+          "m": 0.14
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-030.webp",
@@ -1657,11 +1657,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.22
         },
         {
           "t": "Normal",
-          "m": 0.08
+          "m": 0.05
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-034.webp",
@@ -1677,11 +1677,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.13
+          "m": 0.15
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-037.webp",
@@ -1697,11 +1697,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.06
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.19
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-038.webp",
@@ -1717,11 +1717,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.18
         },
         {
           "t": "Normal",
-          "m": 0.09
+          "m": 0.14
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-039.webp",
@@ -1741,7 +1741,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.19
+          "m": 0.17
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-040.webp",
@@ -1757,7 +1757,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 3.05
+          "m": 3.39
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-108.webp",
@@ -1773,7 +1773,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 3.31
+          "m": 3.52
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-118.webp",
@@ -1789,7 +1789,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.42
+          "m": 1.45
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-119.webp",
@@ -1805,7 +1805,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.68
+          "m": 2.17
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-120.webp",
@@ -1821,7 +1821,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 3.59
+          "m": 3.52
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-121.webp",
@@ -1837,7 +1837,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 27.27
+          "m": 31.04
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-135.webp",
@@ -1853,7 +1853,7 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.2
         },
         {
           "t": "Normal",
@@ -1873,11 +1873,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.05
+          "m": 0.08
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.21
+          "m": 0.19
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-042.webp",
@@ -1893,11 +1893,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.09
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.24
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-043.webp",
@@ -1913,11 +1913,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.11
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.21
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-046.webp",
@@ -1933,11 +1933,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.11
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.32
+          "m": 0.26
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-048.webp",
@@ -1957,7 +1957,7 @@
         },
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.13
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-049.webp",
@@ -1977,7 +1977,7 @@
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.21
+          "m": 0.26
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-050.webp",
@@ -1993,7 +1993,7 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.13
         },
         {
           "t": "Reverse Holofoil",
@@ -2013,11 +2013,11 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.14
+          "m": 0.15
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.18
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-052.webp",
@@ -2033,11 +2033,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.26
+          "m": 0.16
         },
         {
           "t": "Normal",
-          "m": 0.14
+          "m": 0.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-056.webp",
@@ -2053,11 +2053,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.26
+          "m": 0.21
         },
         {
           "t": "Holofoil",
-          "m": 0.18
+          "m": 0.15
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-057.webp",
@@ -2073,11 +2073,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.24
         },
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-059.webp",
@@ -2093,11 +2093,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.11
+          "m": 0.13
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.29
+          "m": 0.26
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-061.webp",
@@ -2113,11 +2113,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.29
+          "m": 0.23
         },
         {
           "t": "Normal",
-          "m": 0.12
+          "m": 0.1
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-062.webp",
@@ -2133,11 +2133,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.32
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-063.webp",
@@ -2153,11 +2153,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.18
         },
         {
           "t": "Normal",
-          "m": 0.13
+          "m": 0.14
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-064.webp",
@@ -2173,11 +2173,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.15
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.3
+          "m": 0.25
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-065.webp",
@@ -2193,11 +2193,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.27
+          "m": 0.28
         },
         {
           "t": "Normal",
-          "m": 0.17
+          "m": 0.12
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-066.webp",
@@ -2213,7 +2213,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 0.38
+          "m": 0.45
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-067.webp",
@@ -2229,11 +2229,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.25
         },
         {
           "t": "Normal",
-          "m": 0.12
+          "m": 0.14
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-068.webp",
@@ -2249,11 +2249,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.18
+          "m": 0.1
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.24
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-073.webp",
@@ -2269,11 +2269,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.18
+          "m": 0.14
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.22
+          "m": 0.21
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-074.webp",
@@ -2289,11 +2289,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.11
+          "m": 0.12
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.23
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-076.webp",
@@ -2309,11 +2309,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.09
+          "m": 0.1
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.24
+          "m": 0.22
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-077.webp",
@@ -2329,11 +2329,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.22
         },
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.14
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-081.webp",
@@ -2349,11 +2349,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.28
+          "m": 0.2
         },
         {
           "t": "Holofoil",
-          "m": 0.16
+          "m": 0.1
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-082.webp",
@@ -2369,11 +2369,11 @@
       "prints": [
         {
           "t": "Reverse Holofoil",
-          "m": 0.26
+          "m": 0.16
         },
         {
           "t": "Normal",
-          "m": 0.13
+          "m": 0.11
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-086.webp",
@@ -2389,11 +2389,11 @@
       "prints": [
         {
           "t": "Normal",
-          "m": 0.1
+          "m": 0.09
         },
         {
           "t": "Reverse Holofoil",
-          "m": 0.25
+          "m": 0.17
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-087.webp",
@@ -2409,7 +2409,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 5.12
+          "m": 4.73
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-088.webp",
@@ -2425,7 +2425,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 3.77
+          "m": 4.21
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-113.webp",
@@ -2441,7 +2441,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 4.6
+          "m": 4.66
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-116.webp",
@@ -2457,7 +2457,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 2.66
+          "m": 2.97
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-122.webp",
@@ -2473,7 +2473,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 2.45
+          "m": 2.54
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-123.webp",
@@ -2489,7 +2489,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 9.61
+          "m": 10.55
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-124.webp",
@@ -2505,7 +2505,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.48
+          "m": 1.39
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-129.webp",
@@ -2521,7 +2521,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.68
+          "m": 2.1
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-132.webp",
@@ -2537,7 +2537,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 3.54
+          "m": 3.82
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-133.webp",
@@ -2553,7 +2553,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 1.72
+          "m": 1.59
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-134.webp",
@@ -2569,7 +2569,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 32.17
+          "m": 37.13
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-137.webp",
@@ -2585,7 +2585,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 292.92
+          "m": 302.41
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-138.webp",
@@ -2601,7 +2601,7 @@
       "prints": [
         {
           "t": "Holofoil",
-          "m": 213.17
+          "m": 208.7
         }
       ],
       "sourceImage": "https://cdn.shopify.com/s/files/1/0988/0630/0999/files/delta-reign-141.webp",
